@@ -57,15 +57,13 @@ Power BI Desktop is required to interact with the `.pbix`. Screenshots are stati
 
 ## Screenshots
 
-Add sanitized screenshots to `screenshots/` and update the paths below.
-
 ### Executive overview
 
-![Superstore 360 Executive Overview](screenshots/superstore-360-executive-overview.png)
+![Executive Overview](screenshots/Executive-overview.png)
 
 ### Data model
 
-![Power BI star schema](screenshots/data-model.png)
+![Star Schema](screenshots/Star-schema.png)
 
 ### Optional additional views
 
